@@ -14,7 +14,8 @@ Software engineer with 3+ years of experience building backend and data systems 
 
 ## Experience
 `04/2023–present`
-**Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics
+**Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics<br>
+
 *Software Engineer* (since 04/2026):<br>
 Designing and building backend APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.<br>
 Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
