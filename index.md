@@ -49,19 +49,23 @@ Organising venues, preparing and moderating speeddating events with up to 50 par
 Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
 
 ## Skills
-**Object Oriented Programming**<br>
 
-**Dagster Data Pipeline Orchestration for ETL Processes**<br>
+**Software Design & Architecture**<br>
+Designing modular, maintainable backend systems in Python with a focus on clean code structure: object-oriented design, design patterns and SOLID principles, clear separation of domain logic, data access and API layers. Experienced in turning proof-of-concept code into production-ready, testable services.
 
-**Modelling of Real-World Problems as Mathematical Optimisation Problems**<br>
+**Data Engineering**<br>
+Building and orchestrating ETL pipelines with Dagster; migrating legacy pipelines from Azure Functions into standardised, scalable workflows.
 
-## Tech
-- **Python**: FastAPI, Polars, Pandas, NumPy, Gurobi & Pulp, SciKit-Learn, PySpark, Alembic
-- **SQL**: Postgres, Microsoft SQL Server
-- **Dagster**
-- **Docker & Github Actions**
-- **TypeScript**: Angular & React
-- **Java & Maven**
+**Mathematical Optimisation**<br>
+Modelling real-world problems as (multi-objective) optimisation problems, e.g. MILP with Gurobi & PuLP.
+
+**Tech Stack**
+- **Languages:** Python, SQL, TypeScript, Java
+- **Backend & Data:** FastAPI, Alembic, Polars, Pandas, NumPy, PySpark
+- **Databases:** PostgreSQL, Microsoft SQL Server
+- **ML & Optimisation:** scikit-learn, Gurobi, PuLP
+- **Orchestration & Infrastructure:** Dagster, Docker, GitHub Actions, Azure, Git
+- **Frontend:** Angular, React
 
 
 ## Selected Projects and Work
