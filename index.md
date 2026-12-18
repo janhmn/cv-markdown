@@ -1,134 +1,75 @@
 ---
 layout: cv
-title: Lebenslauf Daniel Drognitz
+title: CV Jan Heumann
 ---
-# Daniel Drognitz
+# Jan Heumann
 <br>
-Geboren am: 24.03.1985, Thalwil, Schweiz
+born on: 10.12.1998, Singen, Germany
 
-Friedrichstrasse 19<br>
-4055 Basel<br>
-078 806 02 61
+Weidestr. 111h<br>
+22083 Hamburg<br>
 
 <div id="webaddress">
-<a href="daniel@drognitz.ch">daniel@drognitz.ch</a>
-| <a href="https://drognitz.ch">drognitz.ch</a>
+<a href="jan.hmn@googlemail.com">jan.hmn@googlemail.com</a>
 </div>
 
 
-## Ausbildung
-`10/2024-05/2025`
-**Jahreskurs** **Mediation und Konfliktvermittlung** <br>
-bei Yoram Mosenzon und der Empathie Initiative
+## Education
+`10/2023-03/2026`
+**Master of Science** at **KIT (Karlsruhe Institute of Technology)** <br>
+1.5, Business Informatics, Focus Topics: Data Science & AI and applications in Logistics & Smart Energy Grids
 
-`10/2022-03/2023`
-**Jahreskurs** **im** **Unterrichten und Verkörpern von gewaltfreier Kommunikation** <br>
-bei Yoram Mosenzon und der Empathie Initiative
+`10/2018-03/2023`
+**Bachelor of Science** at **KIT (Karlsruhe Institute of Technology)** <br>
+1.9, Business Informatics, Focus Topics: Theoretical Computer Science & Software Engineering
 
-`05/2022-06/2022`
-**Vertiefungskurs Empathie und Konfliktlösung** bei der Empathie Initiative
+`09/2009-06/2017`
+**Abitur** at **Gymnasium Engen**
 
-`02/2022-04/2022`
-**Grundlagenkurs Empathie und Konfliktlösung** bei der Empathie Initiative
+## Experience
+`04/2026-`
+**Software Engineer** at **Shipzero GmbH** <br>
+Working on the Backend APIs that enable the usage of the application, as well as providing endpoints towards the data processing teams. My tasks resolved around redesigning POC-Level software towards scalable OO tools and supporting users in transitioning live environments.
 
-`09/2014-07/2017`
-**MA in Transziplinarität** an der ZHdK
+`04/2025-03/2026`
+**Working Student Software Engineering** at **Shipzero GmbH** <br>
+Working on migrating existing ETL processes from Azure Functions into a standardised, maintainable and scalable Dagster Pipeline.
 
-`09/2009-07/2012`
-**BA Theorie** im Departement Medien und Kunst an der ZHdK
+`04/2023-03/2025`
+**Internship & Working Student Data Engineering** at **Shipzero GmbH** <br>
+Analysing, Cleaning & Transforming data from multiple clients in the logistics sector, preparing for the process of emission calculation.
 
-`08/2005-08/2006`
-**Berufsmatura** mit gestalterischem Schwerpunkt 
-GBMS, St. Gallen
+`10/2021-03/2023`
+**Tutor Information Systems** at **Institute for Information Systems and Management** at **KIT**<br>
+Preparing and lecturing rehearsal groups for first and second year students as well as preparing and grading exercise and exam tasks.
 
-`08/2004-08/2005`
-**Lehre als Hochbauzeichner**, 
-Architekturbüro Fischer, Tägerwilen
+`04/2021-03/2026`
+**Organisation and Coaching of University Sports Club**<br>
+Organising the classes, the budgets and the coaches for a sports group at University, offering courses to play team-based sports.
 
-`08/2000-08/2004`
-**Lehre als Hochbauzeichner**, 
-Klein & Müller Architekturbüro, Kreuzlingen
+`01/2020-03/2023`
+**Speeddating Moderator** at **Self-Employed Freelance Work**<br>
+Organising venues, preparing and moderating speeddating events with up to 50 participants.
 
-`08/1998-06/2000`
-**Sekundarschule**, Kreuzlingen
+## Voluteering
+`2017`
+**Young Bafana Soccer School**
+Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
 
-`08/1997-08/1998`
-**Sekundarschule**, Root
+## Skills
+**Object Oriented Programming**
+**Dagster Data Pipeline Orchestration for ETL Processes**
+**Modelling of Real-World Problems as Mathematical Optimisation Problems**
 
-`08/1996-08/1997`
-**Primarschule**, Dierikon
+## Selected Projects and Work
+**Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
+Master Thesis, 1.0
+Modelling real-world logistics networks as an optimisation problem, and providing it as a usable web tool. The tool enables to explore the solution space for pareto-optimal solutions combining the goal functions values of cost, time and emissions.
+**Explaining profit differences between the German Intraday Market and Day-Ahead Market**<br>
+Seminar Thesis, 1.0
+Analysing performance of energy trading approaches using battery storage in the german electricity grid. Using ML approaches to find possible explanations for what circumstances explain the differences in profit margins.
 
-`08/1992-08/1996`
-__Montessorischule__, Luzern
-
-## Berufserfahrung
-`08/2019-`
-**Customer Care Agent** bei cyon in Basel
-
-`10/2018-08/2019`
-**Fotografieassistenz** bei Oliver Oettli, Biel
-
-`01/2014-12/2017`
-**Büroplaner** bei Gräub Office
-
-`2013-2020`
-**Freischaffender Fotograf und Bildbearbeiter**
-
-`2011-2018`
-**Freelance Fotograf** und Bildbearbeiter an der ZhdK
-
-`12/2010-11/2014`
-**Freelance Bildbearbeiter** bei Süsstrunk & Jericke, Zürich
-
-`03/2007-09/2012`
-**CAD-Planer** bei Denz, Nänikon
-
-`11/2006-01/2007`
-**Fotografiepraktikum** bei Frank Müller, Gottmadingen
-
-## Persönliche Entwicklung
-`09/2012-05/2013`
-**Reise durch Australien, Südost-Asien und Indien**
-
-## Ehrenamtliche Tätigkeiten
-`2020-`
-**Empathie Initiative**
-Durchführung von Kursen, Assistieren in Kursen und Mitarbeit in Gremien
-
-`2012-2017`
-**Studentische Nachhaltigkeitswoche der fünf Zürcher Hochschulen**
-Standort- und Projektkoordination 
-
-## Sprachen
-**Deutsch** Muttersprache<br>
-**Englisch** Verhandlungssicher<br>
-**Französisch** Grundkenntnisse <br>
-
-## Publikationen
-`03/2018`
-**Die Ökologien des Klebens** 
-Vortrag, im Eigenverlag
-
-`03/2018`
-**Eat Your Sidewalk! Codebook** 
-Spurse Mitübersetzung, im Eigenverlag
-
-`01/2018`
-**Ökologien der Sorge** | transversal texts 
-Mitherausgeber und Übersetzung des Texts “Für eine Neubegründung sozialer Praktiken” von Felix Guattari
-
-`05/2017`
-**Die Ökologien der Faulheit** 
-Im Eigenverlag
-
-`05/2017`
-**Kritik! - Eine Publikation als Ausstellung** 
-Verschiedene Beiträge
-
-`09/2016`
-**Wie eine Depression heilen?** 
-Franco ‘Bifo’ Berardi, Mitübersetzung
-
-`05/2012`
-**How to Exit** 
-Im Eigenverlag
+## Languages
+**German** fluent<br>
+**English** fluent<br>
+**French** basic<br>
