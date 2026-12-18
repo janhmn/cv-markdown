@@ -57,9 +57,9 @@ Organising venues, preparing and moderating speeddating events with up to 50 par
 Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
 
 ## Skills
-**Object Oriented Programming**
-**Dagster Data Pipeline Orchestration for ETL Processes**
-**Modelling of Real-World Problems as Mathematical Optimisation Problems**
+**Object Oriented Programming**<br>
+**Dagster Data Pipeline Orchestration for ETL Processes**<br>
+**Modelling of Real-World Problems as Mathematical Optimisation Problems**<br>
 
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
