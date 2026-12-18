@@ -17,11 +17,13 @@ Weidestr. 111h<br>
 ## Education
 `10/2023-03/2026`
 **Master of Science** at **KIT (Karlsruhe Institute of Technology)** <br>
-1.5, Business Informatics, Focus Topics: Data Science & AI and applications in Logistics & Smart Energy Grids
+1.5, Business Informatics <br>
+Focus Topics: Data Science & AI and applications in Logistics & Smart Energy Grids
 
 `10/2018-03/2023`
 **Bachelor of Science** at **KIT (Karlsruhe Institute of Technology)** <br>
-1.9, Business Informatics, Focus Topics: Theoretical Computer Science & Software Engineering
+1.9, Business Informatics <br>
+Focus Topics: Theoretical Computer Science & Software Engineering
 
 `09/2009-06/2017`
 **Abitur** at **Gymnasium Engen**
@@ -53,7 +55,7 @@ Organising venues, preparing and moderating speeddating events with up to 50 par
 
 ## Voluteering
 `2017`
-**Young Bafana Soccer School**
+**Young Bafana Soccer School**<br>
 Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
 
 ## Skills
@@ -74,11 +76,11 @@ Volunteering in a soccer school for kids from historically disadvantaged backgro
 
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
-Master Thesis, 1.0
+Master Thesis, 1.0 <br>
 Modelling real-world logistics networks as an optimisation problem, and providing it as a usable web tool. The tool enables to explore the solution space for pareto-optimal solutions combining the goal functions values of cost, time and emissions.
 
 **Explaining profit differences between the German Intraday Market and Day-Ahead Market**<br>
-Seminar Thesis, 1.0
+Seminar Thesis, 1.0 <br>
 Analysing performance of energy trading approaches using battery storage in the german electricity grid. Using ML approaches to find possible explanations for what circumstances explain the differences in profit margins.
 
 ## Languages
