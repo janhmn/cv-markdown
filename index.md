@@ -15,12 +15,14 @@ Software engineer with 3+ years of experience building backend and data systems 
 ## Experience
 `04/2023–present`
 **Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics
-- *Software Engineer* (since 04/2026):<br>
+*Software Engineer* (since 04/2026):<br>
 Designing and building backend APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.<br>
 Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
-- *Working Student Software Engineering* (04/2025–03/2026):<br>
+
+*Working Student Software Engineering* (04/2025–03/2026):<br>
 Migrated 20+ ETL processes from Azure Functions to Dagster improving reliability, monitorability and scalability.
-- *Intern & Working Student Data Engineering* (04/2023–03/2025):<br>
+
+*Intern & Working Student Data Engineering* (04/2023–03/2025):<br>
 Analysed, cleaned & transformed data from multiple clients in the logistics sector, preparing for the process of emission calculation.
 
 `10/2021-03/2023`
