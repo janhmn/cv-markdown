@@ -44,7 +44,7 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 - **ML & Optimisation:** scikit-learn, Gurobi, PuLP
 - **Orchestration & Infrastructure:** Dagster, Docker, GitHub Actions, Azure, Git
 - **Frontend:** Angular, React
-- 
+
 ## Education
 `10/2023-03/2026`
 **M.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT (Karlsruhe Institute of Technology)** <br>
