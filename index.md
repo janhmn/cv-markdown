@@ -28,9 +28,12 @@ title: CV Jan Heumann
 `04/2023–present`
 
 **Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics
-- *Software Engineer* (since 04/2026): Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services
-- *Working Student Software Engineering* (04/2025–03/2026): Migrated 20+ ETL processes from Azure Functions to dagster improving reliability, monitorability and scalability.
-- *Intern & Working Student Data Engineering* (04/2023–03/2025): Analysing, Cleaning & Transforming data from multiple clients in the logistics sector, preparing for the process of emission calculation.
+- *Software Engineer* (since 04/2026):<br>
+Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services
+- *Working Student Software Engineering* (04/2025–03/2026):<br>
+Migrated 20+ ETL processes from Azure Functions to dagster improving reliability, monitorability and scalability.
+- *Intern & Working Student Data Engineering* (04/2023–03/2025):<br>
+Analysing, Cleaning & Transforming data from multiple clients in the logistics sector, preparing for the process of emission calculation.
 
 
 `10/2021-03/2023`
@@ -50,7 +53,7 @@ Organising classes with up to 100 students and 12 coaches and  budgets for a spo
 **Speeddating Moderator** as **Freelancer for Agencies**<br>
 Organising venues, preparing and moderating speeddating events with up to 50 participants.
 
-## Voluteering
+## Volunteering
 `2017`
 
 **Young Bafana Soccer School**<br>
