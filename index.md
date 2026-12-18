@@ -63,6 +63,15 @@ Volunteering in a soccer school for kids from historically disadvantaged backgro
 
 **Modelling of Real-World Problems as Mathematical Optimisation Problems**<br>
 
+## Tech
+- Python: FastAPI, Polars, Pandas, NumPy, Gurobi & Pulp, SciKit-Learn, PySpark, Alembic
+- SQL: Postgres, Microsoft SQL Server
+- Dagster
+- Docker & Github Actions
+- TypeScript: Angular & React
+- Java & Maven
+
+
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
 Master Thesis, 1.0
