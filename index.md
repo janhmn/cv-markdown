@@ -8,6 +8,22 @@ title: CV Jan Heumann
 <a href="mailto:jan.hmn@googlemail.com">jan.hmn@googlemail.com</a>
 </div>
 
+## Profile
+Software engineer with 3+ years of experience building backend and data systems for emissions accounting in logistics. Focused on clean, maintainable software architecture – turning prototypes into modular, production-ready services. Background in data engineering and mathematical optimisation (M.Sc. Business Informatics, KIT).
+
+## Experience
+`04/2023–present`
+**Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics
+- *Software Engineer* (since 04/2026):<br>
+Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services
+- *Working Student Software Engineering* (04/2025–03/2026):<br>
+Migrated 20+ ETL processes from Azure Functions to dagster improving reliability, monitorability and scalability.
+- *Intern & Working Student Data Engineering* (04/2023–03/2025):<br>
+Analysing, Cleaning & Transforming data from multiple clients in the logistics sector, preparing for the process of emission calculation.
+
+`10/2021-03/2023`
+**Tutor Information Systems** at **Institute for Information Systems and Management** at **KIT**<br>
+Preparing and lecturing tutorials for first- and second-year students as well as preparing and grading exercise and exam tasks.
 
 ## Education
 `10/2023-03/2026`
@@ -20,21 +36,6 @@ title: CV Jan Heumann
 
 `09/2009-06/2017`
 **Abitur** at **Gymnasium Engen**
-
-## Experience
-`04/2023–present`
-**Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics
-- *Software Engineer* (since 04/2026):<br>
-Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services
-- *Working Student Software Engineering* (04/2025–03/2026):<br>
-Migrated 20+ ETL processes from Azure Functions to dagster improving reliability, monitorability and scalability.
-- *Intern & Working Student Data Engineering* (04/2023–03/2025):<br>
-Analysing, Cleaning & Transforming data from multiple clients in the logistics sector, preparing for the process of emission calculation.
-
-
-`10/2021-03/2023`
-**Tutor Information Systems** at **Institute for Information Systems and Management** at **KIT**<br>
-Preparing and lecturing tutorials for first- and second-year students as well as preparing and grading exercise and exam tasks.
 
 
 ## Other Experience
