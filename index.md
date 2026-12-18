@@ -58,13 +58,16 @@ Volunteering in a soccer school for kids from historically disadvantaged backgro
 
 ## Skills
 **Object Oriented Programming**<br>
+
 **Dagster Data Pipeline Orchestration for ETL Processes**<br>
+
 **Modelling of Real-World Problems as Mathematical Optimisation Problems**<br>
 
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
 Master Thesis, 1.0
 Modelling real-world logistics networks as an optimisation problem, and providing it as a usable web tool. The tool enables to explore the solution space for pareto-optimal solutions combining the goal functions values of cost, time and emissions.
+
 **Explaining profit differences between the German Intraday Market and Day-Ahead Market**<br>
 Seminar Thesis, 1.0
 Analysing performance of energy trading approaches using battery storage in the german electricity grid. Using ML approaches to find possible explanations for what circumstances explain the differences in profit margins.
