@@ -6,6 +6,7 @@ title: CV Jan Heumann
 
 <div id="webaddress">
 <a href="mailto:jan.hmn@googlemail.com">jan.hmn@googlemail.com</a>
+  <a href="https://www.linkedin.com/in/janhmn/">LinkedIn</a>
 </div>
 
 ## Profile
