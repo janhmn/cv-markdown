@@ -59,7 +59,7 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 **B.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT** <br>
 1.9, Focus Topics: Theoretical Computer Science & Software Engineering
 
-## Selected Projects and Work
+## Selected Projects
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
 Master Thesis, 1.0 <br>
 Modelling real-world logistics networks as an optimisation problem, and providing it as a streamlit app using a FastAPI backend, that builds and solves the problem using Gurobi.
