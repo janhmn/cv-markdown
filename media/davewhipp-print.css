@@ -283,6 +283,27 @@ strong {
 	display: none;
 }
 
+p,
+ul,
+ol,
+li {
+	break-inside: avoid;
+	page-break-inside: avoid;
+	/* older browsers */
+}
+
+/* keep headings with the text below them */
+h1,
+h2,
+h3 {
+	break-after: avoid;
+	page-break-after: avoid;
+}
+
+/* keep a job title with its bullet list */
+p:has(+ ul) {
+	break-after: avoid;
+}
 
 
 /*
