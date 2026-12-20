@@ -10,7 +10,7 @@ title: CV Jan Heumann
 </div>
 
 ## Profile
-Software engineer with 3+ years of experience building backend and data systems for emissions accounting in logistics. Focused on clean, maintainable software architecture – turning prototypes into modular, production-ready services. Background in data engineering and mathematical optimisation (M.Sc. Business Informatics, KIT).
+Hamburg-based Software Engineer with 3+ years of experience building backend and data systems for emissions accounting in logistics. Focused on clean, maintainable software architecture – turning prototypes into modular, production-ready services. Background in data engineering and mathematical optimisation (M.Sc. Business Informatics, KIT).
 
 ## Experience
 `04/2023–present`
