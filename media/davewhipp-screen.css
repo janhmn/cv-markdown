@@ -62,9 +62,8 @@ body {
 	line-height: 1.5em;
 	/*also written as...  font: normal normal 400 100%/1.5em;*/
 	font-family: "JetBrainsMono NFM",Avenir,Verdana,sans-serif;
-	max-width: 60em;      /* neu */
-	margin: 1em auto;     /* ersetzt margin-top und margin-left, zentriert die Seite */
-	padding: 0 1em;       /* der kleine Rand, den margin-left vorher gemacht hat */
+	margin-top: 1em;
+	margin-left: 1em;
 }
 
 p {
