@@ -21,7 +21,8 @@ Designing and building backend APIs (FastAPI, PostgreSQL) for the platform and f
 Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
 
 **Working Student Software Engineering** (04/2025–03/2026):<br>
-Migrated 20+ ETL processes from Azure Functions to Dagster improving reliability, monitorability and scalability.
+Migrated 20+ ETL processes from Azure Functions to Dagster improving reliability, monitorability and scalability.<br>
+The processes pull live tracking data from telematic systems of trucks.
 
 **Intern & Working Student Data Engineering** (04/2023–03/2025):<br>
 Analysed, cleaned & transformed data from multiple clients in the logistics sector, preparing for the process of emission calculation.
@@ -41,7 +42,7 @@ Building and orchestrating ETL pipelines with Dagster; migrating legacy pipeline
 **Mathematical Optimisation**<br>
 Modelling real-world problems as (multi-objective) optimisation problems, e.g. MILP with Gurobi & PuLP.
 
-**Tech Stack**
+**Tech Stacks**
 - **Languages:** Python, SQL, TypeScript, Java
 - **Backend & Data:** FastAPI, Alembic, Polars, Pandas, NumPy, PySpark
 - **Databases:** PostgreSQL, Microsoft SQL Server
