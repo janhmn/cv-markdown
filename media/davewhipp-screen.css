@@ -230,13 +230,13 @@ h1+p {
 }
 
 h2 {
-	font-size: 1.1em;
 	color: #bc412b;
 	margin-top: 3em;
 	position: relative;
-	top: 1.4em;
+	top: 1.5em;
 	text-align: right;
 	width: 20%;
+	font-weight: bolder;
 }
 
 h3 {

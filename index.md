@@ -83,4 +83,7 @@ Organising venues, preparing and moderating speed dating events with up to 50 pa
 Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
 
 ## Languages
-**German** native, **English** fluent, **French** basic<br>
+
+**German** native, **English** fluent, **French** basic
+
+<br>
