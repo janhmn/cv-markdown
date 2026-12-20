@@ -10,7 +10,7 @@ title: CV Jan Heumann
 </div>
 
 ## Profile
-Hamburg-based Software Engineer with 3+ years of experience building backend and data systems for emissions accounting in logistics. Focused on clean, maintainable software architecture – turning prototypes into modular, production-ready services. Background in Data Science & Engineering and mathematical optimisation (M.Sc. Business Informatics, KIT).
+Hamburg-based software engineer with 3+ years of experience building backend APIs and data pipelines – from ingesting live truck telematics data to transactional systems with real financial impact. Focused on clean, maintainable architecture – turning prototypes into modular, production-ready services. M.Sc. Business Informatics (KIT).
 
 ## Experience
 `04/2023–present`
@@ -23,24 +23,20 @@ Hamburg-based Software Engineer with 3+ years of experience building backend and
 - Building lean monitoring tools for microservices.
 
 **Working Student Software Engineering** (04/2025–03/2026):<br>
-Migrated 20+ ETL processes from Azure Functions to Dagster improving reliability, monitorability and scalability.<br>
-The processes pull live tracking data from telematic systems of trucks.
+- Migrated 20+ ETL processes, tracking live truck data in telematics systems, from Azure Functions to Dagster improving reliability, monitorability and scalability.<br>
 
 **Intern & Working Student Data Engineering** (04/2023–03/2025):<br>
-Analysed, cleaned & transformed data from multiple clients in the logistics sector, preparing for the process of emission calculation.
+- Analysed, cleaned & transformed data from multiple clients in the logistics sector, preparing for the process of emission calculation.
 
 `10/2021-03/2023`
 **Tutor Information Systems** at **Institute for Information Systems and Management** at **KIT**<br>
-Prepared and taught tutorials for first- and second-year students as well as prepared and graded exercise and exam questions.
+- Prepared and taught tutorials for first- and second-year students as well as prepared and graded exercise and exam questions.
 
 ## Skills
 
 **Software Design & Architecture**<br>
 Designing modular, maintainable backend systems in Python with a focus on clean code structure: object-oriented design, design patterns and SOLID principles, clear separation of domain logic, data access and API layers.
 Test-driven development, CI/CD and agile workflows.
-
-**Data Engineering**<br>
-Building and orchestrating ETL pipelines with Dagster; migrating legacy pipelines from Azure Functions into standardised, scalable workflows.
 
 **Mathematical Optimisation**<br>
 Modelling real-world problems as (multi-objective) optimisation problems, e.g. MILP with Gurobi & PuLP.
@@ -52,7 +48,7 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 - **ML & Optimisation:** scikit-learn, Gurobi, PuLP
 - **Orchestration & Infrastructure:** Dagster, Docker, GitHub Actions, Azure, Git, Redis
 - **Frontend:** Angular, React
-- **Privacy & Security:** OAUTH, JWT, Credential Management
+- **Privacy & Security:** OAUTH, JWT, Azure Key Vault
 
 ## Education
 `10/2023-03/2026`
@@ -66,7 +62,8 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
 Master Thesis, 1.0 <br>
-Modelling real-world logistics networks as an optimisation problem, and providing it as a usable web tool. The tool enables users to explore the solution space for Pareto-optimal solutions trading off costs, time and emissions.
+Modelling real-world logistics networks as an optimisation problem, and providing it as a streamlit app using a FastAPI backend, that builds and solves the problem using Gurobi.
+The tool enables users to explore the solution space for Pareto-optimal solutions trading off costs, time and emissions.
 
 **Explaining profit differences between the German Intraday Market and Day-Ahead Market**<br>
 Seminar Thesis, 1.0 <br>
@@ -86,6 +83,4 @@ Organising venues, preparing and moderating speed dating events with up to 50 pa
 Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
 
 ## Languages
-**German** native<br>
-**English** fluent<br>
-**French** basic<br>
+**German** native, **English** fluent, **French** basic<br>
