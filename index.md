@@ -18,8 +18,8 @@ Hamburg-based Software Engineer with 3+ years of experience building backend and
 
 **Software Engineer** (since 04/2026):<br>
 - Reworking the book-and-claim system that allocates emission savings to customers under ISO 22095 chain-of-custody rules (in progress). Every allocation has real financial value, so the Python/PostgreSQL backend is designed for transactional integrity, auditability and preventing double-claiming.
-- Designing and building backend REST-APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.
-- Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
+- Designing and building backend REST APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.
+- Refactoring proof-of-concept code into maintainable, scalable, object-oriented services.
 - Building lean monitoring tools for microservices.
 
 **Working Student Software Engineering** (04/2025–03/2026):<br>
@@ -37,7 +37,7 @@ Prepared and taught tutorials for first- and second-year students as well as pre
 
 **Software Design & Architecture**<br>
 Designing modular, maintainable backend systems in Python with a focus on clean code structure: object-oriented design, design patterns and SOLID principles, clear separation of domain logic, data access and API layers.
-Implementation along TDD, with CI/CD along agile development processes.
+Test-driven development, CI/CD and agile workflows.
 
 **Data Engineering**<br>
 Building and orchestrating ETL pipelines with Dagster; migrating legacy pipelines from Azure Functions into standardised, scalable workflows.
@@ -52,7 +52,7 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 - **ML & Optimisation:** scikit-learn, Gurobi, PuLP
 - **Orchestration & Infrastructure:** Dagster, Docker, GitHub Actions, Azure, Git, Redis
 - **Frontend:** Angular, React
-- **Privacy & Security:** OAUTH (JWT), Credential Management
+- **Privacy & Security:** OAUTH, JWT, Credential Management
 
 ## Education
 `10/2023-03/2026`
@@ -62,9 +62,6 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 `10/2018-03/2023`
 **B.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT** <br>
 1.9, Focus Topics: Theoretical Computer Science & Software Engineering
-
-`09/2009-06/2017`
-**Abitur** at **Gymnasium Engen**
 
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
@@ -80,7 +77,7 @@ Analysing performance of energy trading approaches using battery storage in the 
 **Organisation and Coaching of University Sports Club**<br>
 Organised weekly team sports classes (volleyball, basketball, soccer, ultimate frisbee) for up to 100 students, coordinating 12 coaches and managing the budget. Coached Volleyball & Ultimate Frisbee myself.
 
-`01/2020--3/2023`
+`01/2020-3/2023`
 **Speed Dating Moderator** as **Freelancer for Agencies**<br>
 Organising venues, preparing and moderating speed dating events with up to 50 participants.
 
