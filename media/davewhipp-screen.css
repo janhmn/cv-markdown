@@ -59,6 +59,7 @@ body {
 	font-family: Avenir,Verdana,sans-serif;
 	margin-top: 1em;
 	margin-left: 1em;
+	width: 55%;
 }
 
 p {
@@ -87,9 +88,12 @@ p code {
 ul {
 	position: relative;
 	left: 25%;
-	width: 75%;
+	width: 55%;
 	margin-bottom: 1.5em;
 	margin-top: -0.5em;
+}
+ol {
+	width: 55%;
 }
 
 /*uncomment to get dashes in the list*/
