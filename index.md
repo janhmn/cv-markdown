@@ -45,7 +45,7 @@ Building and orchestrating ETL pipelines with Dagster; migrating legacy pipeline
 **Mathematical Optimisation**<br>
 Modelling real-world problems as (multi-objective) optimisation problems, e.g. MILP with Gurobi & PuLP.
 
-**Tech Stacks**
+## Tech Stacks
 - **Languages:** Python, SQL, TypeScript, Java
 - **Backend & Data:** FastAPI, Alembic, Polars, Pandas, NumPy, PySpark
 - **Databases:** PostgreSQL, Microsoft SQL Server
@@ -66,7 +66,6 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 `09/2009-06/2017`
 **Abitur** at **Gymnasium Engen**
 
-
 ## Selected Projects and Work
 **Reconstruction of Intermodal Freight Routes in Data Uncertainty under Sustainability Consideration**<br>
 Master Thesis, 1.0 <br>
@@ -75,7 +74,6 @@ Modelling real-world logistics networks as an optimisation problem, and providin
 **Explaining profit differences between the German Intraday Market and Day-Ahead Market**<br>
 Seminar Thesis, 1.0 <br>
 Analysing performance of energy trading approaches using battery storage in the german electricity grid. Used ML approaches to identify possible drivers for profit differences.
-
 
 ## Other Experience
 `04/2021-03/2026`
@@ -86,11 +84,9 @@ Organised weekly team sports classes (volleyball, basketball, soccer, ultimate f
 **Speed Dating Moderator** as **Freelancer for Agencies**<br>
 Organising venues, preparing and moderating speed dating events with up to 50 participants.
 
-## Volunteering
 `2017`
 **Young Bafana Soccer School**<br>
 Volunteering in a soccer school for kids from historically disadvantaged backgrounds in Somerset West, South Africa.
-
 
 ## Languages
 **German** native<br>
