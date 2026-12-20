@@ -10,15 +10,17 @@ title: CV Jan Heumann
 </div>
 
 ## Profile
-Hamburg-based Software Engineer with 3+ years of experience building backend and data systems for emissions accounting in logistics. Focused on clean, maintainable software architecture – turning prototypes into modular, production-ready services. Background in data engineering and mathematical optimisation (M.Sc. Business Informatics, KIT).
+Hamburg-based Software Engineer with 3+ years of experience building backend and data systems for emissions accounting in logistics. Focused on clean, maintainable software architecture – turning prototypes into modular, production-ready services. Background in Data Science & Engineering and mathematical optimisation (M.Sc. Business Informatics, KIT).
 
 ## Experience
 `04/2023–present`
 **Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics<br>
 
 **Software Engineer** (since 04/2026):<br>
-Designing and building backend APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.<br>
-Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
+- Reworking the book-and-claim system that allocates emission savings to customers under ISO 22095 chain-of-custody rules (in progress). Every allocation has real financial value, so the Python/PostgreSQL backend is designed for transactional integrity, auditability and preventing double-claiming.
+- Designing and building backend REST-APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.
+- Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
+- Building lean monitoring tools for microservices.
 
 **Working Student Software Engineering** (04/2025–03/2026):<br>
 Migrated 20+ ETL processes from Azure Functions to Dagster improving reliability, monitorability and scalability.<br>
@@ -29,12 +31,13 @@ Analysed, cleaned & transformed data from multiple clients in the logistics sect
 
 `10/2021-03/2023`
 **Tutor Information Systems** at **Institute for Information Systems and Management** at **KIT**<br>
-Preparing and taught tutorials for first- and second-year students as well as preparing and grading exercise and exam questions.
+Prepared and taught tutorials for first- and second-year students as well as prepared and graded exercise and exam questions.
 
 ## Skills
 
 **Software Design & Architecture**<br>
 Designing modular, maintainable backend systems in Python with a focus on clean code structure: object-oriented design, design patterns and SOLID principles, clear separation of domain logic, data access and API layers.
+Implementation along TDD, with CI/CD along agile development processes.
 
 **Data Engineering**<br>
 Building and orchestrating ETL pipelines with Dagster; migrating legacy pipelines from Azure Functions into standardised, scalable workflows.
@@ -47,16 +50,17 @@ Modelling real-world problems as (multi-objective) optimisation problems, e.g. M
 - **Backend & Data:** FastAPI, Alembic, Polars, Pandas, NumPy, PySpark
 - **Databases:** PostgreSQL, Microsoft SQL Server
 - **ML & Optimisation:** scikit-learn, Gurobi, PuLP
-- **Orchestration & Infrastructure:** Dagster, Docker, GitHub Actions, Azure, Git
+- **Orchestration & Infrastructure:** Dagster, Docker, GitHub Actions, Azure, Git, Redis
 - **Frontend:** Angular, React
+- **Privacy & Security:** OAUTH (JWT), Credential Management
 
 ## Education
 `10/2023-03/2026`
-**M.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT (Karlsruhe Institute of Technology)** <br>
+**M.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT** <br>
 1.5, Focus Topics: Data Science & AI and applications in Logistics & Smart Energy Grids
 
 `10/2018-03/2023`
-**B.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT (Karlsruhe Institute of Technology)** <br>
+**B.Sc. Business Informatics (Wirtschaftsinformatik)** at **KIT** <br>
 1.9, Focus Topics: Theoretical Computer Science & Software Engineering
 
 `09/2009-06/2017`
