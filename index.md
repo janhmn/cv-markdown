@@ -17,8 +17,7 @@ Hamburg-based Software Engineer with 3+ years of experience building backend and
 **Shipzero GmbH** — Business Intelligence Platform for Emission Data in Logistics<br>
 
 **Software Engineer** (since 04/2026):<br>
-- Reworking the book-and-claim system that allocates emission savings to customers under ISO 22095 chain-of-custody rules (in progress).<br>
-- Every allocation has real financial value, so the Python/PostgreSQL backend is designed for transactional integrity, auditability and preventing double-claiming.
+- Reworking the book-and-claim system that allocates emission savings to customers under ISO 22095 chain-of-custody rules (in progress). Every allocation has real financial value, so the Python/PostgreSQL backend is designed for transactional integrity, auditability and preventing double-claiming.
 - Designing and building backend REST-APIs (FastAPI, PostgreSQL) for the platform and for internal data processing teams.
 - Refactoring proof-of-concept code into maintainable, scalable, object-oriented Services.
 - Building lean monitoring tools for microservices.
